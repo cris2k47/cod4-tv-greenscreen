@@ -1,5 +1,7 @@
 # tv_greenscreen — green-screen TVs for CoD4 multiplayer
 
+![The TV and monitor screens on Broadcast turning green and back with the tv_greenscreen console command](docs/greenscreen.gif)
+
 One DLL that turns the screens of the TVs and monitors in the stock multiplayer maps into a flat
 chroma-key green (pure `#00FF00`), switched on and off with one console command. Only the glass
 turns green: the TV casing keeps its normal look.
