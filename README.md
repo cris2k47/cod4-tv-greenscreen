@@ -27,10 +27,14 @@ Open the console (`~`) and type:
 
 | Command | Effect |
 |---|---|
-| `tv_greenscreen` | toggle |
-| `tv_greenscreen on` / `off` (or `1` / `0`) | switch on / off |
+| `/tv_greenscreen` | toggle |
+| `/tv_greenscreen on` / `off` (or `1` / `0`) | switch on / off |
 
-To toggle with a key: `bind F7 tv_greenscreen`.
+Start the line with `/`. In a match, the console sends anything without the slash to chat
+instead of running it. If opening the console leaves a character in the input line (`º` on a
+Spanish keyboard), delete it so the line starts with the slash.
+
+To toggle with a key: `/bind F7 tv_greenscreen`.
 
 The setting stays on across map changes: screens on the next map turn green as it loads.
 
@@ -61,7 +65,7 @@ still apply on top, so for a perfectly flat `#00FF00` also turn those off (on a 
 `devmap` these may need `sv_cheats 1`):
 
 ```
-r_filmUseTweaks 1; r_filmTweakEnable 0; r_glowUseTweaks 1; r_glowTweakEnable 0
+/r_filmUseTweaks 1; r_filmTweakEnable 0; r_glowUseTweaks 1; r_glowTweakEnable 0
 ```
 
 ## Online play
@@ -71,6 +75,9 @@ treat that like a cheat and kick or ban you. Use it offline: private/local match
 without anti-cheat, or demo playback.
 
 ## Troubleshooting
+
+If the command does nothing in a match and your text shows up in chat, the line did not start
+with `/` (see [Use](#use)).
 
 `tv_greenscreen.log` (created in the game folder at start-up) says whether the DLL found the
 expected game version and installed its hooks, and which screen materials it changed (or why it
